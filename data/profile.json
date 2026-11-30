@@ -1,21 +1,21 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "followers": 9,
-  "repositories": 17,
+  "repositories": 10,
   "stars": 3,
   "languages": {
-    "Swift": 589576,
-    "HTML": 213968,
+    "Swift": 328131,
     "TypeScript": 96921,
-    "Python": 75075,
     "JavaScript": 41457,
+    "Python": 34550,
+    "Shell": 25135,
+    "HTML": 17984,
     "CSS": 15801,
-    "Shell": 15372,
     "Go": 9723,
     "Dockerfile": 624
   },
   "calendar": {
-    "totalContributions": 233,
+    "totalContributions": 230,
     "weeks": [
       {
         "contributionDays": [
@@ -1679,8 +1679,8 @@
           },
           {
             "date": "2026-09-24",
-            "contributionCount": 1,
-            "contributionLevel": "FIRST_QUARTILE"
+            "contributionCount": 0,
+            "contributionLevel": "NONE"
           },
           {
             "date": "2026-09-25",
@@ -1781,17 +1781,17 @@
           },
           {
             "date": "2026-10-12",
-            "contributionCount": 18,
-            "contributionLevel": "THIRD_QUARTILE"
+            "contributionCount": 16,
+            "contributionLevel": "SECOND_QUARTILE"
           },
           {
             "date": "2026-10-13",
-            "contributionCount": 21,
-            "contributionLevel": "THIRD_QUARTILE"
+            "contributionCount": 0,
+            "contributionLevel": "NONE"
           },
           {
             "date": "2026-10-14",
-            "contributionCount": 3,
+            "contributionCount": 1,
             "contributionLevel": "FIRST_QUARTILE"
           },
           {
@@ -1864,7 +1864,7 @@
           },
           {
             "date": "2026-10-27",
-            "contributionCount": 4,
+            "contributionCount": 2,
             "contributionLevel": "FIRST_QUARTILE"
           },
           {
@@ -1893,8 +1893,8 @@
         "contributionDays": [
           {
             "date": "2026-11-01",
-            "contributionCount": 2,
-            "contributionLevel": "FIRST_QUARTILE"
+            "contributionCount": 0,
+            "contributionLevel": "NONE"
           },
           {
             "date": "2026-11-02",
@@ -1952,7 +1952,7 @@
           },
           {
             "date": "2026-11-12",
-            "contributionCount": 10,
+            "contributionCount": 13,
             "contributionLevel": "SECOND_QUARTILE"
           },
           {
@@ -2049,8 +2049,13 @@
         "contributionDays": [
           {
             "date": "2026-11-29",
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
+            "contributionCount": 1,
+            "contributionLevel": "FIRST_QUARTILE"
+          },
+          {
+            "date": "2026-11-30",
+            "contributionCount": 23,
+            "contributionLevel": "THIRD_QUARTILE"
           }
         ]
       }
